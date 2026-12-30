@@ -1,9 +1,9 @@
-:root{color-scheme:light;--main:var(--cocoa);--mist:var(--cream-1);--ink:var(--espresso);--sky:var(--sand);--soft:var(--taupe)}
+:root{color-scheme:light;--head:#000;--main:var(--cocoa);--mist:var(--cream-1);--ink:var(--espresso);--sky:var(--sand);--soft:var(--taupe)}
 :root{--cocoa:#55463b;--disc:#eaddcf;--floor:#dccbb9;--shade:#c4af9a;--cream-1:#f6f0e8;--espresso:#2b2522;--sand:#e5d6c5;--camel:#c9ae94;--taupe:#6b5e55;--line:#d3c2b0;--line-dark:#94806f;--oat:#eadfd2;--cloth-1:#f0e6da;--cloth-2:#e6d8c9;--cloth-3:#d6c3af;--cloth-4:#e8dbcd;--motif:#b3917a;--cocoa-dark:#3f332a;--lapel:#d1b9a1;--paper:#fbf8f4;--coast:#d8c8b6;--form:#dcb594;--wood:#5c4032;--bg:#fdfbf8;--tile:#7a6454}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:80px}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"Bodoni Moda",Didot,Georgia,serif;font-weight:600;line-height:1.08;margin:0;text-wrap:balance}
+h1,h2,h3{font-family:Lora,Georgia,"Times New Roman",serif;font-weight:700;color:var(--head);line-height:1.08;margin:0;text-wrap:balance}
 h2{font-size:clamp(32px,4.4vw,50px)}h3{font-size:24px;line-height:1.2}
 p{margin:0;max-width:62ch}a{color:inherit}ul{list-style:none;margin:0;padding:0}
 img,svg{max-width:100%;display:block}
@@ -15,7 +15,7 @@ img,svg{max-width:100%;display:block}
 .stack>*+*{margin-top:20px}
 
 header{position:sticky;top:0;z-index:5;background:var(--bg);display:flex;align-items:center;justify-content:space-between;gap:4px 24px;flex-wrap:wrap;padding:8px max(5vw,18px,calc((100vw - 1200px)/2))}
-.brand{font:600 24px/44px "Bodoni Moda",Didot,Georgia,serif;text-decoration:none}
+.brand{color:var(--head);font:700 24px/44px Lora,Georgia,"Times New Roman",serif;text-decoration:none}
 nav{display:flex;gap:clamp(14px,2.4vw,32px)}
 nav a{line-height:44px;text-decoration:none;font-weight:500;border-bottom:3px dashed transparent}
 nav a:hover,nav a[aria-current]{border-color:var(--main)}
@@ -100,3 +100,6 @@ figcaption{font-size:16px}.shots figcaption{margin-top:10px}
 .kids .solo{height:auto;aspect-ratio:4/5;max-width:340px;margin-top:32px}
 .shots h3{margin-top:4px}.shots figcaption p{color:var(--soft);margin-top:4px}
 @media(max-width:600px){.kids>img{height:auto}}
+/* white headings on dark areas */
+.cream.dark,.proj,.trio a:nth-child(3),.trio a:nth-child(4){--head:#fff}
+.hero h1{font-size:clamp(44px,6.6vw,86px);letter-spacing:-.01em}
