@@ -105,3 +105,4 @@ figcaption{font-size:16px}.shots figcaption{margin-top:10px}
 .hero h1{font-size:clamp(44px,6.6vw,86px);letter-spacing:-.01em}
 /* phone menu: two rows of three */
 @media(max-width:600px){header{position:static}nav{display:grid;grid-template-columns:repeat(3,auto);gap:0 12px}nav a{font-size:16px;line-height:38px;justify-self:start}}
+dd a{font-size:clamp(17px,2vw,21px);overflow-wrap:anywhere}

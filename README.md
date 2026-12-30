@@ -14,11 +14,4 @@ Clone or download this repository and double-click `index.html`. Keep all the fi
 ## Change something
 - **Text:** open `index.html` in a code editor such as VS Code, find the words, edit and save.
 - **Photo:** put the new photo in `images/` with the same file name as the old one.
-- **Contact details:** search for `To be added` in `index.html`.
-
-## Before it goes online
-- [ ] Email, LinkedIn and social links
-- [ ] Internship company and department
-- [ ] Dates for the sales and teaching jobs
-- [ ] Keep or remove the CGPA
-- [ ] CV download
+- **Contact details:** search for `mailto:` and `tel:` in `index.html`.
