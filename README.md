@@ -2,6 +2,8 @@
 
 A plain HTML and CSS website. Nothing to install or build.
 
+Live address: https://thiqauni-max.github.io/Akhi-portfolio-/
+
 ## Open it on your computer
 Clone or download this repository and double-click `index.html`. Keep all the files together.
 
